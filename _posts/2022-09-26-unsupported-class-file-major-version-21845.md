@@ -13,8 +13,6 @@ tags:
 excerpt: major version 21845 = 0x5555，一个不可能属于 Java 规范的数字，最终追到了 zlib 优化版在特定边界条件下把 padding 字节暴露给了调用方。
 ---
 
-# 从 `Unsupported class file major version 21845` 追查到 zlib 越界填充
-
 在 Java 生态中，`Unsupported class file major version` 通常意味着：当前使用的 ASM、Groovy 或构建工具不认识由更高版本 JDK 生成的 class 文件。
 
 但如果报错中的 major version 是 **21845**，问题就没那么简单了。

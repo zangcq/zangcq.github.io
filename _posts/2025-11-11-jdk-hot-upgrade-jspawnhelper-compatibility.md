@@ -12,8 +12,6 @@ tags:
 excerpt: 不要覆盖运行中 JVM 的 JDK 目录——旧 JVM 按旧协议传参，磁盘上的 jspawnhelper 已是新版，参数校验不通过导致子进程启动失败。
 ---
 
-# 原地升级 JDK 后子进程启动失败：`jspawnhelper` 版本不匹配问题分析
-
 ## 摘要
 
 在 Linux 环境中，如果直接覆盖正在被 Java 进程使用的 JDK 目录，运行中的 JVM 与磁盘上的 JDK 文件可能来自不同版本。此时，`ProcessBuilder.start()` 或 `Runtime.exec()` 启动子进程时，可能调用新版 `jspawnhelper`，而父 JVM 仍按旧版协议传递参数，最终导致子进程启动失败。

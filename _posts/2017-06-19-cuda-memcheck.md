@@ -8,8 +8,6 @@ tags:
 - GPU
 ---
 
-# CUDA-MEMCHECK
-
 ### 1.Introduction
 
 CUDA-MEMCHECK是一个在CUDA toolkit 中的功能性的正确性检查组件。

@@ -14,8 +14,6 @@ tags:
 excerpt: 开启 -XX:-DontCompileHugeMethods 后接连遭遇 C1 SIGSEGV 和 C2 out of nodes——本文记录 jsoniter 生成的大方法从崩溃到成功编译的全过程。
 ---
 
-# Java CodeGen 场景 HugeMethod JIT 优化实录：C1 编译器崩溃与"编译不生效"问题排查
-
 ## 摘要
 
 基于 SQL 计算引擎、数据序列化（jsoniter、Protobuf、fastjson 等）的 Java 框架普遍使用 CodeGen：在运行时拼接生成 Java 源码，再调用 javac API 编译成字节码加载执行。这类生成代码往往包含一些 **HugeMethod（大方法）**。

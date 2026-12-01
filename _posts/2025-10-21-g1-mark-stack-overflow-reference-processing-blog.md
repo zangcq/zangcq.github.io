@@ -11,8 +11,6 @@ tags:
 excerpt: G1 Remark 引用处理阶段 Mark Stack 溢出的机制分析：本地队列与全局栈、容量单位、fail-fast 原因及按需扩容修复。
 ---
 
-# G1 GC 引用处理阶段 Mark Stack 溢出问题分析
-
 > 实现范围：现场日志中的版本为 OpenJDK 17.0.9+11；下文的旧实现机制对照上游 JDK17u，动态扩容机制对照 JDK-8280087 的主线修复。源码说明不等同于已经验证现场二进制或定制分支。
 >
 > `weak_refs_work`

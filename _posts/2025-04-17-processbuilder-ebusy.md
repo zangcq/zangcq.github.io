@@ -12,8 +12,6 @@ tags:
 excerpt: jemalloc 统计 socket 占用了 fd 3，与 JDK posix_spawn() 的 fail pipe 发生 dup2() 竞争，导致 ProcessBuilder.start() 偶发 EBUSY。
 ---
 
-# JDK 17 下 ProcessBuilder.start() 偶发 `error=16, Device or resource busy` 的排查与分析
-
 > 本文由一次线上排障记录整理而来，已去除业务名称、内部仓库、内部平台链接、机器信息、人员信息和具体项目标识，仅保留技术分析过程与可复用结论。
 
 ## TL;DR

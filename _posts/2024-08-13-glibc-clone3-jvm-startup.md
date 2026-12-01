@@ -12,8 +12,6 @@ tags:
 excerpt: 新基础镜像中的 glibc 默认使用 clone3()，而旧版 Docker seccomp 策略无法正确处理，导致 JVM 误报 Out of system resources 启动失败。
 ---
 
-# 一次 Java 虚拟机启动失败问题的排查：`Cannot create GC thread` 背后的 `glibc` / `clone3` 兼容性
-
 ## 背景
 
 某流式计算任务在一类基于旧版 Docker 运行时的容器环境中启动失败，报错如下：

@@ -5,8 +5,6 @@ categories:
 - DAC-SDC
 ---
 
-### caffe - goturn 安装问题汇总
-
 #### 1.caffe目录未找到
 ```
 

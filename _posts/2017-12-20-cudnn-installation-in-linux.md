@@ -5,8 +5,6 @@ categories:
 - 机器学习
 ---
 
-# `cudnn` Installation in Linux
-
 安装教程相对简单,实际原理就是将 `cudnn`的库加入 `cuda` 的 `include` 和 `lib` 文件夹中
 
 ## 0.前提

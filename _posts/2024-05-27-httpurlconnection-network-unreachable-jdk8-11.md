@@ -12,8 +12,6 @@ tags:
 excerpt: IPv6-only 环境已设置 preferIPv6Addresses，连接仍报 Network is unreachable——根因竟是 JDK 把 fd 0 上的 Unix Domain Socket 误判为禁用 IPv6 的信号。
 ---
 
-# JDK 8/11 中 HttpURLConnection 抛出 "Network is unreachable" 的一次排查
-
 在一台仅启用 IPv6 的 Linux 主机上，Java 程序已经设置 `-Djava.net.preferIPv6Addresses=true`，访问 HTTPS 地址时却仍然抛出 `java.net.SocketException: Network is unreachable`。同一程序换到较新的 JDK 后恢复正常。
 
 问题最终与 DNS、目标服务和 `HttpURLConnection` 本身都无关：**当标准输入（文件描述符 0）是 Unix Domain Socket 时，旧版 JDK 的 IPv6 探测逻辑可能错误地判定 IPv6 不可用。**

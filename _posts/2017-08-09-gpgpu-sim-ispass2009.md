@@ -9,8 +9,6 @@ tags:
 - Shell
 ---
 
-# GPGPU-Sim ispass2009 编译问题０
-
 最早接触GPU-SIM时的几个问题．**thanks the reply for wdw**
 
 ## Question

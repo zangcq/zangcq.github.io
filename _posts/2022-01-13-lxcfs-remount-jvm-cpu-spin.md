@@ -13,8 +13,6 @@ tags:
 excerpt: lxcfs 重启后 JVM 已打开 fd 进入 EOF，旧版 JDK 逐行读取循环只判断 \n 而未判断 EOF，导致 native 代码中持续空转占满一个 CPU 核。
 ---
 
-# lxcfs 重新挂载后 JVM 单核 CPU 100%：一次 EOF 处理缺失导致的死循环
-
 ## 摘要
 
 在使用 lxcfs 向容器提供 `/proc` 视图的环境中，lxcfs 服务重启或文件系统重新挂载后，JVM 已打开的 `/proc` 文件描述符可能无法继续获得有效内容。某些旧版本 JDK 的 Linux 系统监控实现逐字符读取文件时，只判断换行符而未判断 `EOF`，因此可能在 native 代码中持续空转，表现为某个 JVM 监控线程长期占满一个 CPU 核。

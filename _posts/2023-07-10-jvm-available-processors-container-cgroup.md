@@ -12,8 +12,6 @@ tags:
 excerpt: 容器分配 2 核，JVM 却读到 96 核——梳理 HotSpot 在不同 JDK 版本、cgroup v1/v2、quota/shares/affinity 下计算 active processor count 的完整逻辑。
 ---
 
-# 在容器里 `Runtime.availableProcessors()` 为什么会"变大"？——从 HotSpot 的 active CPU 计算说起
-
 ## 背景
 
 某业务在容器环境中启动时，会根据 `Runtime.getRuntime().availableProcessors()` 计算默认工作线程数。业务方观测到：容器明明只分配了很少的 CPU（例如 2 核），但 JVM 读到的可用 CPU 数却接近宿主机总核数（例如 96 核），从而导致线程数膨胀并触发资源/配额类的启动失败。

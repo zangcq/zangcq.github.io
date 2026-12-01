@@ -7,8 +7,6 @@ tags:
 - GPU
 ---
 
-# Zero copy in TK１and TX1 and TX２
-
 ## tx1 架构图
 
 *(Legacy image unavailable; original hosted on old site.)*

@@ -14,8 +14,6 @@ tags:
 excerpt: Full GC 反复触发、堆内存却不紧张？根因可能在 Metaspace 的碎片化——从 Metadata GC Threshold 到 Last ditch collection 的排查与修复。
 ---
 
-# 从频繁 Full GC 到任务崩溃：一次 Metaspace 碎片化问题排查
-
 在类动态生成、频繁部署或 ClassLoader 生命周期复杂的 Java 应用中，堆内存可能并不紧张，进程却仍然反复触发 Full GC，甚至最终因元数据分配失败而崩溃。
 
 这类问题的关键往往不在 Java Heap，而在 **Metaspace**。

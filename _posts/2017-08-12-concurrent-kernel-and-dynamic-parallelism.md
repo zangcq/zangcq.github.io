@@ -7,8 +7,6 @@ tags:
 - GPU
 ---
 
-# concurrent kernel and dynamic parallelism
-
 ## concurrent kernel
 
 废话少说，上图 ![](https://lh3.googleusercontent.com/-FUPni3vN9zU/WQnZfyui7cI/AAAAAAAAAGM/_GwxpPx4Atk4v2SFc8ti7sJ0EBqBsfL3gCLcB/s1600/concurrent%252Bkernel%252Bexecution.png)
